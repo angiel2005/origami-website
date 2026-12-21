@@ -1,0 +1,26 @@
+{
+  "id": "./index.html",
+  "name": "Fold & Flourish - Origami World",
+  "short_name": "Fold & Flourish",
+  "description": "Learn origami through tutorials, practice and creative paper-folding activities.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f6f0",
+  "theme_color": "#39796b",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
